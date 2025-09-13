@@ -1,0 +1,138 @@
+.container {
+  height: 1200px;
+  width: 1500px;
+  border: 1px solid;
+  display: flex;
+  margin: 0 auto;
+  flex-direction: column;
+  background-color: aliceblue;
+  background-image: url(background.jpg);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.background {
+  height: auto;
+  width: 100%;
+}
+
+header {
+  background-image: url("salogo.jpg");
+  background-repeat: no-repeat;
+  background-size: 76% 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  margin: 10px 20px;
+  padding: 60px 40px;
+  padding-right: 1000px;
+}
+
+.logo {
+  height: 20px;
+  justify-content: center;
+  padding-right: 100px;
+}
+
+main {
+  height: 560px;
+  width: 1500px;
+  display: flex;
+  flex: 2;
+}
+
+footer {
+  width: 0 auto;
+  color: white;
+  text-align: center;
+  padding: 10px 20px;
+  font-size: 1.2em;
+  border-top: 5px double #00fd54;
+}
+
+.section1 {
+  height: 150px;
+  float: left;
+  justify-content: center;
+  flex: 1;
+  color: purple;
+  border-left: 1px #00fd54;
+}
+
+.section2 {
+  height: 100px;
+  width: 100%;
+  color: aliceblue;
+  flex: 3;
+  background-repeat: no-repeat;
+  background-position-x: right;
+  font-size: 20px;
+}
+
+.image-right {
+  text-align: right;
+}
+
+.container-hours {
+  padding: 10px;
+  border-left: 2px solid #00fd54;
+}
+
+.container-directions {
+  padding: 10px;
+  border-left: 2px solid #00fd54;
+}
+
+.container-welcome {
+  padding: 10px;
+  border-left: 2px solid #00fd54;
+  margin-top: 20px;
+  padding-bottom: 20px;
+}
+
+.Hours {
+  background-color: green;
+  width: 350px;
+  border-left: 2px solid #00fd54;
+}
+
+.Directions {
+  background-color: green;
+  width: 350px;
+}
+
+.welcome {
+  background-color: green;
+  font-size: 40px;
+  font-style: italic;
+  position: relative;
+  z-index: 2;
+  width: 750px;
+  font-weight: 100px;
+  text-indent: 80px;
+}
+
+.slidebar {
+  border-radius: 0px;
+  background-color: rgb(255, 255, 255);
+  width: 250px;
+  height: 300px;
+  margin: 20px;
+  justify-content: space-between;
+  padding: 0 auto;
+  font-size: 5%;
+  box-shadow: 10px 10px 10px #fcfaf9e7;
+  align-items: center;
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  font-size: 10px;
+  gap: 12px;
+  padding: 20px;
+}
+
+.item {
+  font-size: 30px;
+  color: purple;
+}
